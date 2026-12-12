@@ -1,4 +1,5 @@
 # chattingKaro/backend\app\routers/health.py
+# this file is responsible for maintaining a healthy connection 
 
 from fastapi import APIRouter, Request, HTTPException
 from backend.core.redis import create_redis_client

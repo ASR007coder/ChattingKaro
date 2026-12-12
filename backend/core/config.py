@@ -10,6 +10,10 @@ ROOT = Path(__file__).resolve().parents[2]
 
 class Settings(BaseSettings):
     REDIS_URL : str
+    TURNSTILE_SECRET_KEY: str
+    HEARTBEAT_INTERVAL: int 
+    INACTIVITY_THRESHOLD: int 
+    RECONNECTION_GRACE_PERIOD : int
 
     model_config = SettingsConfigDict(
 
